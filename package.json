@@ -1,0 +1,14 @@
+{
+    "name": "sum-service-render",
+    "version": "1.0.0",
+    "description": "Web service and client for calculating sum",
+    "main": "server_sum.js",
+    "scripts": {
+        "start": "node server_sum.js"
+    },
+    "engines": {
+        "node": ">=18"
+    },
+    "author": "Sheremet Nazarii",
+    "license": "MIT"
+}

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sum Calculator Service</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <main class="container">
+        <section class="card">
+            <div class="badge">Web service + client</div>
+
+            <h1>Sum Calculator Service</h1>
+
+            <p class="description">
+                Клієнт надсилає GET-запит до web service за маршрутом
+                <code>/sum?a=&lt;number&gt;&amp;b=&lt;number&gt;</code>,
+                а сервер повертає JSON з результатом.
+            </p>
+
+            <form id="sumForm">
+                <label for="a">Enter first number (a):</label>
+                <input id="a" name="a" type="number" step="any" placeholder="Наприклад: 12" required>
+
+                <label for="b">Enter second number (b):</label>
+                <input id="b" name="b" type="number" step="any" placeholder="Наприклад: 8" required>
+
+                <button type="submit">Calculate Sum</button>
+            </form>
+
+            <div id="result" class="result hidden"></div>
+
+            <div class="api-example">
+                <h2>Приклад API-запиту</h2>
+                <a href="/sum?a=5&b=7" target="_blank">/sum?a=5&amp;b=7</a>
+            </div>
+
+            <footer>
+                Виконав: Шеремет Назарій, група Б 23-2. Дисципліна: Веб-програмування.
+            </footer>
+        </section>
+    </main>
+
+    <script src="/client.js"></script>
+</body>
+</html>
